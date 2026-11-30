@@ -456,14 +456,14 @@ class _AchievementsPageState extends State<AchievementsPage> {
       theme: pw.ThemeData.withFont(base: regular, bold: bold),
       build: (context) => pw.Container(
         padding: const pw.EdgeInsets.all(34),
-        decoration: pw.BoxDecoration(border: pw.Border.all(color: PdfColor.fromHex('#861B36'), width: 4)),
+        decoration: pw.BoxDecoration(border: pw.Border.all(color: pw.PdfColor.fromHex('#861B36'), width: 4)),
         child: pw.Column(mainAxisAlignment: pw.MainAxisAlignment.spaceEvenly, children: [
           pw.Image(logo, height: 92),
-          pw.Text('BAŞARI SERTİFİKASI', style: pw.TextStyle(font: bold, fontSize: 30, color: PdfColor.fromHex('#861B36'))),
+          pw.Text('BAŞARI SERTİFİKASI', style: pw.TextStyle(font: bold, fontSize: 30, color: pw.PdfColor.fromHex('#861B36'))),
           pw.Text('Dijital Korkut Hikâyeleri', style: pw.TextStyle(font: bold, fontSize: 20)),
           pw.Text('Altı kitabın tamamını okuyarak Korkut Ata’nın Varisi unvanını kazandın.',
               textAlign: pw.TextAlign.center, style: pw.TextStyle(font: regular, fontSize: 16)),
-          pw.Text('Tebrik ederiz!', style: pw.TextStyle(font: bold, fontSize: 22, color: PdfColor.fromHex('#C79443'))),
+          pw.Text('Tebrik ederiz!', style: pw.TextStyle(font: bold, fontSize: 22, color: pw.PdfColor.fromHex('#C79443'))),
           pw.Text('Tarih: ${DateTime.now().day}.${DateTime.now().month}.${DateTime.now().year}',
               style: pw.TextStyle(font: regular, fontSize: 12)),
         ]),
