@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:pdf/pdf.dart' as pdf;
 import 'package:pdf/widgets.dart' as pw;
 import 'package:printing/printing.dart';
 import 'package:pdfx/pdfx.dart';
@@ -452,18 +453,18 @@ class _AchievementsPageState extends State<AchievementsPage> {
     final logo = pw.MemoryImage(logoBytes.buffer.asUint8List());
     final doc = pw.Document();
     doc.addPage(pw.Page(
-      pageFormat: PdfPageFormat.a4.landscape,
+      pageFormat: pdf.PdfPageFormat.a4.landscape,
       theme: pw.ThemeData.withFont(base: regular, bold: bold),
       build: (context) => pw.Container(
         padding: const pw.EdgeInsets.all(34),
-        decoration: pw.BoxDecoration(border: pw.Border.all(color: pw.PdfColor.fromHex('#861B36'), width: 4)),
+        decoration: pw.BoxDecoration(border: pw.Border.all(color: pdf.PdfColor.fromHex('#861B36'), width: 4)),
         child: pw.Column(mainAxisAlignment: pw.MainAxisAlignment.spaceEvenly, children: [
           pw.Image(logo, height: 92),
-          pw.Text('BAŞARI SERTİFİKASI', style: pw.TextStyle(font: bold, fontSize: 30, color: pw.PdfColor.fromHex('#861B36'))),
+          pw.Text('BAŞARI SERTİFİKASI', style: pw.TextStyle(font: bold, fontSize: 30, color: pdf.PdfColor.fromHex('#861B36'))),
           pw.Text('Dijital Korkut Hikâyeleri', style: pw.TextStyle(font: bold, fontSize: 20)),
           pw.Text('Altı kitabın tamamını okuyarak Korkut Ata’nın Varisi unvanını kazandın.',
               textAlign: pw.TextAlign.center, style: pw.TextStyle(font: regular, fontSize: 16)),
-          pw.Text('Tebrik ederiz!', style: pw.TextStyle(font: bold, fontSize: 22, color: pw.PdfColor.fromHex('#C79443'))),
+          pw.Text('Tebrik ederiz!', style: pw.TextStyle(font: bold, fontSize: 22, color: pdf.PdfColor.fromHex('#C79443'))),
           pw.Text('Tarih: ${DateTime.now().day}.${DateTime.now().month}.${DateTime.now().year}',
               style: pw.TextStyle(font: regular, fontSize: 12)),
         ]),
